@@ -1,0 +1,39 @@
+name: CoreSurvival
+version: 1.0
+main: me.anhname.coresurvival.CoreSurvival
+api-version: 1.20
+author: Truong
+
+commands:
+  sethome:
+    description: Dat nha
+    usage: /sethome
+  home:
+    description: Ve nha
+    usage: /home
+  spawn:
+    description: Ve spawn
+    usage: /spawn
+  setspawn:
+    description: Dat spawn server
+    usage: /setspawn
+   back:
+    description: Quay lai vi tri truoc do
+    usage: /back
+   tpa:
+    description: Xin teleport toi nguoi choi khac
+    usage: /tpa <player>
+  tpaccept:
+    description: Chap nhan teleport
+    usage: /tpaccept
+
+permissions:
+  coresurvival.sethome:
+    default: true
+  coresurvival.home:
+    default: true
+  coresurvival.spawn:
+    default: true
+    coresurvival.setspawn:
+    default: op
+    
